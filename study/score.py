@@ -2,6 +2,7 @@
 import csv
 import hashlib
 import itertools
+from math import comb
 import json
 import random
 import re
@@ -143,6 +144,13 @@ def main():
     for m,n,base,nb in [("dual",len(ids),"rapid",0),("lines",len(ids),"dual",len(ids))]:
         comparisons.append([m,base,100,*interval(ids,errors[m,n,100],errors[base,nb,100])])
     write("intervals.csv","method baseline reviewed_fields delta_pp low high",comparisons)
+    # Post hoc exact paired check, with the original review lists held fixed.
+    baseline=errors["rapid",0,100]
+    dual=errors["dual",len(ids),100]
+    better,worse=len(baseline-dual),len(dual-baseline)
+    n=better+worse
+    p=min(1,2*sum(comb(n,k) for k in range(min(better,worse)+1))/2**n)
+    write("paired_test.csv","better worse unchanged exact_p",[[better,worse,len(ids)-n,p]])
     keys=list(sample())
     assert len(keys)==200
     fieldset=list(itertools.product(keys,F))
