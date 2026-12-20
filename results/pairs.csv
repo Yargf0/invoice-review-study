@@ -1,0 +1,3 @@
+subset,sources,neither,bad_only,clean_only,both,mcnemar_exact
+all,46,28,15,0,3,6.103515625e-05
+outside_pilot,26,17,7,0,2,0.015625

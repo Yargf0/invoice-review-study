@@ -1,0 +1,30 @@
+{
+  "split": "val",
+  "seed": 0,
+  "bootstrap": 20000,
+  "extra_fields": [
+    0,
+    9,
+    25,
+    50,
+    194
+  ],
+  "tile": 16,
+  "ranking": [
+    "contrast",
+    "sharpness",
+    "noise"
+  ],
+  "fields": [
+    "document_number",
+    "document_date",
+    "seller_name",
+    "buyer_name",
+    "currency",
+    "subtotal",
+    "tax_amount",
+    "total"
+  ],
+  "money_tolerance": "0.01",
+  "order_repeats": 1000
+}

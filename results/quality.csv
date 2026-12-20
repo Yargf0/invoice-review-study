@@ -1,0 +1,4 @@
+quality,queued,positions,reviewed_with_errors,auto_with_errors,total_with_errors
+clean,14,15,1,2,3
+faded,16,19,1,3,4
+bad_scan,44,110,17,1,18

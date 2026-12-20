@@ -1,0 +1,7 @@
+system,exact,accepted,wrong_accepted,queued,flags,left_in_queue,left_all,calls
+direct8,1044,128,29,10,10,0,29,138
+direct9,1069,124,0,14,17,0,0,138
+rules,878,0,0,138,364,21,21,0
+cascade_qwen35_9b_two,933,64,6,74,144,19,25,262
+cascade_qwen35_9b_one,909,14,0,124,237,23,23,138
+cascade_qwen35_9b_two_conf80,930,68,12,70,151,28,40,111

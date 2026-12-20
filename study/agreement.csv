@@ -1,0 +1,12 @@
+group,fields,rapid_errors,tess_errors,same_valid,same_wrong,both_missing,pages_same_wrong
+all,5000,21,367,4626,3,3,3
+number,1000,8,88,908,0,0,0
+date,1000,4,53,944,0,1,0
+net,1000,3,79,921,1,1,1
+tax,1000,0,69,931,0,0,0
+total,1000,6,78,922,2,1,2
+scale_1.0,1000,0,7,993,0,0,0
+scale_0.65,1000,0,14,986,0,0,0
+scale_0.5,1000,0,32,968,0,0,0
+scale_0.4,1000,0,98,902,0,0,0
+scale_0.33,1000,21,216,777,3,3,3

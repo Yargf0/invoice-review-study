@@ -1,0 +1,8 @@
+{
+  "seed": 19122026,
+  "documents": 200,
+  "fonts": ["arial.ttf", "times.ttf", "calibri.ttf", "cour.ttf"],
+  "scales": [1.0, 0.5, 0.33],
+  "tax_percent": [5, 10, 20],
+  "batch": 24
+}

@@ -31,3 +31,4 @@ __pycache__/
 .venv/
 *.pyc
 /study/crops.zip
+!/figures/budget.pdf

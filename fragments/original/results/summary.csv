@@ -1,0 +1,16 @@
+scale,method,correct,wrong,review
+1.0,gray,200,0,0
+1.0,binary,200,0,0
+1.0,agree,200,0,0
+1.0,check,200,0,0
+1.0,combine,200,0,0
+0.5,gray,200,0,0
+0.5,binary,199,0,1
+0.5,agree,199,0,1
+0.5,check,200,0,0
+0.5,combine,200,0,0
+0.33,gray,162,19,19
+0.33,binary,84,65,51
+0.33,agree,79,3,118
+0.33,check,162,1,37
+0.33,combine,168,1,31

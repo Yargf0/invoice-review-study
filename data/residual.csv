@@ -1,0 +1,30 @@
+image,field,gold,predicted,queued
+synth_0009_eb678277_bad_scan,document_date,2023-07-15,2023-07-19,1
+synth_0009_eb678277_bad_scan,tax_amount,108.00,708.00,1
+synth_0045_e6bbac6d_bad_scan,buyer_name,,Neve,1
+synth_0077_02c5a146_bad_scan,buyer_name,Niamh O'Connor,Niamh O'Connor.,1
+synth_0079_fcbaf236_bad_scan,document_number,INV-2023-0756,29,1
+synth_0086_5b186e2f_bad_scan,tax_amount,650.00,5000.00,1
+synth_0107_861a52a9_bad_scan,document_number,PI-2023-07-15-001,PL-2023-07-15-001,1
+synth_0247_5d7a80df_bad_scan,buyer_name,Beta Industries Inc.,Beta Industries tne,1
+synth_0270_3307aef9_bad_scan,buyer_name,John Doe Enterprises,John Doe,0
+synth_0270_3307aef9_bad_scan,document_number,INV-GB-20240615-001,INV-GB-20240615-00,0
+synth_0275_02a6d950_bad_scan,document_date,2024-05-01,2024-01-05,1
+synth_0275_02a6d950_bad_scan,tax_amount,114.00,1425.00,1
+synth_0275_02a6d950_clean,document_date,2024-05-01,2024-01-05,0
+synth_0275_02a6d950_faded,document_date,2024-05-01,2024-01-05,0
+synth_0276_08f366bb_faded,seller_name,Sunrise Property Management Ltd,Sunrise Property,0
+synth_0279_d13b67d1_bad_scan,buyer_name,Celtic Enterprises Inc.,"C Enterprises I reen Road, Cor",1
+synth_0308_57a1b076_bad_scan,document_number,PI-20240319-001,P1-20240319-001,1
+synth_0415_29ac379c_bad_scan,buyer_name,Liam Murphy,Liam,1
+synth_0527_662305be_bad_scan,tax_amount,123.75,1500.00,1
+synth_0581_c565a3c6_bad_scan,seller_name,Acme Consulting LLC,Acme,1
+synth_0620_613c6277_bad_scan,document_date,2023-05-12,2023-12-05,1
+synth_0620_613c6277_clean,document_date,2023-05-12,2023-12-05,1
+synth_0620_613c6277_faded,document_date,2023-05-12,2023-12-05,1
+synth_0661_ce3be13b_bad_scan,document_date,2024-07-01,2024-01-07,1
+synth_0661_ce3be13b_bad_scan,seller_name,Peak Workspace LLC,Peak Workshop,1
+synth_0661_ce3be13b_clean,document_date,2024-07-01,2024-01-07,0
+synth_0661_ce3be13b_faded,document_date,2024-07-01,2024-01-07,0
+synth_0664_034a8f67_bad_scan,buyer_name,Global Tech Corporation,in tin ll,1
+synth_0666_48126704_bad_scan,tax_amount,460.00,2000.00,1

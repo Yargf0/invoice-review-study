@@ -1,0 +1,14 @@
+{
+  "seconds": 43.43086650001351,
+  "crops": 5000,
+  "threads": 4,
+  "system": "Windows",
+  "python": "3.12.11",
+  "versions": {
+    "numpy": "2.2.6",
+    "Pillow": "11.3.0",
+    "opencv-python": "4.12.0.88",
+    "onnxruntime": "1.23.2",
+    "rapidocr-onnxruntime": "1.4.4"
+  }
+}

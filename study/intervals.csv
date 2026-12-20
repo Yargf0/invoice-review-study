@@ -1,0 +1,3 @@
+method,baseline,reviewed_fields,delta_pp,low,high
+dual,rapid,100,-0.5,-1.0,-0.1
+lines,dual,100,0.0,-0.4,0.4

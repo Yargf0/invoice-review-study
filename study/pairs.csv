@@ -1,0 +1,16 @@
+first,second,same_valid,same_wrong,pages_same_wrong,hidden_money
+rapid,tess,927,1,1,0
+rapid,vl0,996,2,1,1
+rapid,vl1,996,2,1,1
+rapid,vl2,976,2,1,1
+rapid,vl3,997,2,1,1
+tess,vl0,928,2,2,0
+tess,vl1,927,1,1,0
+tess,vl2,907,1,1,0
+tess,vl3,927,1,1,0
+vl0,vl1,996,2,1,1
+vl0,vl2,976,2,1,1
+vl0,vl3,999,3,2,1
+vl1,vl2,980,4,2,1
+vl1,vl3,997,2,1,1
+vl2,vl3,977,2,1,1
