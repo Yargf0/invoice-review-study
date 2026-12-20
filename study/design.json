@@ -1,0 +1,14 @@
+{
+  "seed": 2026122101,
+  "originals": 1000,
+  "fonts": ["arial.ttf", "times.ttf", "calibri.ttf", "verdana.ttf"],
+  "scales": [1.0, 0.65, 0.5, 0.4, 0.33],
+  "quality": 78,
+  "fields": ["number", "date", "net", "tax", "total"],
+  "items": ["line1", "line2", "line3"],
+  "second_pages": [0, 250, 500, 1000],
+  "manual_fields": [0, 50, 100, 200],
+  "bootstrap": 5000,
+  "rapid_rec_sha256": "48fc40f24f6d2a207a2b1091d3437eb3cc3eb6b676dc3ef9c37384005483683b",
+  "tess_eng_sha256": "7d4322bd2a7749724879683fc3912cb542f19906c83bcc1a52132556427170b2"
+}
