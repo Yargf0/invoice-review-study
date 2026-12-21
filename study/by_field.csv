@@ -1,0 +1,13 @@
+mode,reviewed,wrong_pages,wrong_fields,number,date,net,tax,total
+confidence,0,19,21,8,4,3,0,6
+confidence,50,12,14,7,0,2,0,5
+confidence,100,10,11,5,0,2,0,4
+confidence,200,7,8,4,0,1,0,3
+balance,0,19,21,8,4,3,0,6
+balance,50,8,9,7,0,1,0,1
+balance,100,7,8,6,0,1,0,1
+balance,200,5,6,4,0,1,0,1
+dual,0,19,21,8,4,3,0,6
+dual,50,7,8,3,0,2,0,3
+dual,100,5,5,2,0,1,0,2
+dual,200,3,3,0,0,1,0,2
