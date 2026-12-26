@@ -1,0 +1,3 @@
+batch,id,invoice,gold_net,gold_tax,gold_total,read_net,read_tax,read_total,second_total,dual_rank,balance_rank,adaptive_rank
+b06,s0347,348152,53396.99,10679.40,64076.39,53396.99,10679.40,84076.39,64076.39,,33,25
+b33,s0079,695226,61976.07,3098.80,65074.87,81976.07,3098.80,85074.87,,,,
