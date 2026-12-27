@@ -32,3 +32,4 @@ __pycache__/
 *.pyc
 /study/crops.zip
 !/figures/budget.pdf
+!/figures/cycle.pdf
