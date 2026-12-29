@@ -1,0 +1,15 @@
+{
+  "scope": "New synthetic paired test after the earlier results were known. Locked locally before rendering, without external registration. No model selection or threshold changes on these pages.",
+  "seed": 2912202603,
+  "originals": 12000,
+  "batches": 12,
+  "versions": ["dot", "comma"],
+  "change": "Same fields, layout, font and scale within each pair. The decimal mark of monetary amounts and item prices is a period in dot and a comma in comma. Dates do not change. Use known field boxes.",
+  "exclusion": "Exclude the 1000 pilot and 58000 previously generated document numbers.",
+  "train": "Use saved logistic coefficients fitted only on b00 to b23. Same model for fixed and updated ranking. No tuning.",
+  "compare": ["confidence", "dual", "balance", "adaptive", "trained", "trained_update"],
+  "checks": [50, 100, 200],
+  "primary": "Residual incorrect invoices at 100 checks per batch, adaptive minus trained_update on dot. Report each format separately, the two image sets are paired.",
+  "secondary": "Report fixed vs updated scores, totals and touched pages. Check transfer of the sign of the primary contrast on comma. Paired 95% percentile bootstrap over batches with 20000 draws. No optional stopping.",
+  "ocr": "PP-OCRv4 on CPU for 5000 regions. Tesseract 5.3.4 eng. Use answers only from 250 selected pages per 1000. Use the same rule for all ranked lists."
+}

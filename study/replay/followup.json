@@ -1,0 +1,20 @@
+{
+  "scope": "Secondary analyses defined after the 48-batch summaries were known. Not a prospective test.",
+  "question": "Can the effect be explained by promoting newly inconsistent amounts or demoting those no longer suspect? Does an error classifier with the same observations benefit from an updated balance flag?",
+  "selection": "Per 1000 pages, fix 250 second reads from the initial predictions, no changes during verification. Missing or invalid fields come first in all modes.",
+  "ablations": {
+    "balance": "initial violation",
+    "promote": "initial OR current violation",
+    "demote": "initial AND current violation",
+    "adaptive": "current violation"
+  },
+  "budget": [50, 100, 200],
+  "comparison_budget": 100,
+  "denominator": "number of invoices with one or more residual reading errors in a batch",
+  "training": "b00-b23 only, non-missing primary predictions. Error label = differs from gold. No evaluation labels for fitting or parameter selection.",
+  "evaluation": "b24-b47 for comparison with the learned score. Report b48-b51, b52-b54 and b55 separately as stress tests.",
+  "classifier": "L2 logistic regression. Sum of negative log likelihood plus 0.5 * squared l2 norm of non-intercept coefficients. No class weights or parameter search. Log error confidence and height standardized from training only, one-hot field, selected page, auxiliary missing, valid disagreement, monetary violation flag. Order by descending error score, breaking ties by low confidence, page and field. Adaptive version refreshes only the last feature after each monetary correction.",
+  "confidence_transform": "ln(1 - confidence + 1e-6)",
+  "other_endpoints": "wrong totals, absolute amount discrepancies, touched pages and field-by-field transitions. Numerical discrepancies are not monetary losses.",
+  "limitations": "Same templates and OCR engines as in the main experiment. Simulated correction. No score threshold or payment authorization. Not a benchmark of any commercial product."
+}

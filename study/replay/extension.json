@@ -1,0 +1,5 @@
+{
+  "name": "secondary analyses before reading new OCR outputs",
+  "auto": "Only test alternate values on selected 250, if primary balance fails. Require exactly one single-field replacement from the second OCR restoring balance. Compare to requiring all three valid second OCR line amounts sum to candidate net. Count right-to-wrong and wrong-to-wrong separately. Never change the primary review experiment.",
+  "stress": "b48-51 unseen fonts, b52-55 jitter x ±9 y ±12. Height: minimum grayscale below 165 in a row. Comparator: missing first, then height and confidence ascending."
+}

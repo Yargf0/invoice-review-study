@@ -1,0 +1,24 @@
+{
+  "seed": 23122694,
+  "batches": 48,
+  "extra_fonts": [
+    "georgia.ttf",
+    "tahoma.ttf",
+    "trebuc.ttf",
+    "consola.ttf"
+  ],
+  "font_batches": 4,
+  "offset_batches": 4,
+  "secondary": 250,
+  "checks": [
+    50,
+    100,
+    200
+  ],
+  "primary": 100,
+  "replicates": 20000,
+  "article": "d43ca8e37f175fc75f9a0c6783ba16c4c9810332",
+  "base": "e3b9a712e00e31213a862a8a01e663d517e63be1",
+  "contrast": "dual fixed minus balance-first adaptive; paired mean residual wrong pages across 48 batches; 95% percentile bootstrap over batches. Report wrong totals and all wrong untouched pages. No tuning on evaluation.",
+  "rules": "missing first, then disagreement or broken monetary identity by priority, then ascending primary confidence/id/field. Recompute after each single field revealed. Fixed secondary selection. Extra fonts and independent crop shifts separate."
+}

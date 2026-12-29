@@ -2,3 +2,5 @@
 *.zip binary
 *.png binary
 *.pdf binary
+
+/study/replay/plan.json -text
